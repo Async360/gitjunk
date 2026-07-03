@@ -1,0 +1,39 @@
+{
+  "name": "gitjunk",
+  "version": "0.1.0",
+  "description": "Audit a git repo for files tracked-but-gitignored and untracked junk that hasn't been gitignored yet",
+  "keywords": [
+    "git",
+    "cli",
+    "gitignore",
+    "lint",
+    "developer-tools"
+  ],
+  "license": "MIT",
+  "author": "Async360",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Async360/gitjunk.git"
+  },
+  "bin": {
+    "gitjunk": "dist/cli.js"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "prepublishOnly": "npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "typescript": "^5.5.0",
+    "vitest": "^4.1.9"
+  }
+}
